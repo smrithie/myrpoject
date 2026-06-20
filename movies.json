@@ -1,0 +1,25 @@
+[
+    {
+        "title":"Interstellar",
+        "poster":"https://th.bing.com/th/id/OIP.CgH9BuH7Y18dtgm4t2d2JAHaK-?o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3",
+        "rating":"8.7",
+        "review":"Amazing science fiction movie."
+        
+    },
+
+    {
+        "title":"Inception",
+        "poster":"https://m.media-amazon.com/images/I/81p+xe8cbnL.jpg",
+        "rating":"8.8",
+        "review":"Mind bending thriller."
+
+    },
+
+    {
+        "title":"The Amazing Spider-Man",
+        "poster":"https://m.media-amazon.com/images/M/MV5BOTA5NDYxNTg0OV5BMl5BanBnXkFtZTgwODE5NzU1MTE@._V1_.jpg",
+        "rating":"7.9",
+        "review":"Beautiful visual effects."
+        
+    }
+]

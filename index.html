@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en" ng-app="movieApp">
+
+<head>
+    <meta charset="UTF-8">
+    <title>MovieHub</title>
+
+    <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.8.2/angular.min.js"></script>
+    <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.8.2/angular-route.min.js"></script>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js"></script>
+</head>
+
+<body>
+
+    <h1 class="title">CineVault</h1>
+
+    <nav>
+        <a href="#!/">Home</a>
+        <a href="#!/movies">Movies</a>
+        
+    </nav>
+
+    <div ng-view></div>
+<footer>
+    © 2026 CineVault | Movie Catalogue
+</footer>
+</body>
+</html>

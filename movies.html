@@ -1,0 +1,64 @@
+<div ng-controller="MovieController">
+
+    <h2>Movie Collection</h2>
+
+    <input
+        type="text"
+        placeholder="Search Movie"
+        ng-model="searchMovie">
+
+    <br><br>
+
+    <h3>Add New Movie</h3>
+
+    <input type="text" placeholder="Movie Name"
+           ng-model="newMovie.title">
+
+    <input type="text" placeholder="Poster URL"
+           ng-model="newMovie.poster">
+
+    <input type="text" placeholder="Rating"
+           ng-model="newMovie.rating">
+
+    <input type="text" placeholder="Review"
+           ng-model="newMovie.review">
+
+    <button ng-click="addMovie()">
+        Add Movie
+    </button>
+
+    <hr>
+
+    <div class="movie-card"
+         ng-repeat="movie in movies | filter:searchMovie">
+
+        <h3 ng-click="selectMovie(movie)">
+            {{movie.title}}
+        </h3>
+
+        <button ng-click="deleteMovie($index)">
+            Delete
+        </button>
+
+    </div>
+
+    <hr>
+
+    <div ng-if="selectedMovie">
+
+        <h2>{{selectedMovie.title}}</h2>
+
+        <img ng-src="{{selectedMovie.poster}}"
+             class="poster">
+
+        <h3>Rating :
+            {{selectedMovie.rating}}
+        </h3>
+
+        <p>
+            {{selectedMovie.review}}
+        </p>
+
+    </div>
+
+</div>
